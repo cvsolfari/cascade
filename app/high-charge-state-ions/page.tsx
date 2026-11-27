@@ -179,7 +179,7 @@ export default function HighChargeStateIonsPage() {
             <figure className="mt-8 overflow-hidden rounded-3xl border border-dashed border-cyan-400/30 bg-slate-900/50">
               <div className="grid md:grid-cols-3">
                 {[
-                  ["Neutral Au⁰", "Nucleus + 79 electrons", "1×"],
+                  ["Neutral Au⁰", "Nucleus + 79 electrons", "0×"],
                   ["Au¹⁺", "One electron removed", "1×"],
                   ["Au¹⁰⁺", "Ten electrons removed", "10×"],
                 ].map(([title, detail, grip], index) => (
