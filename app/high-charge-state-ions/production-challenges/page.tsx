@@ -191,7 +191,7 @@ export default function ProductionChallengesPage() {
               <div className="mt-7 grid items-center gap-5 md:grid-cols-[1fr_1.5fr_1fr]">
                 <div className="rounded-2xl border border-white/10 bg-slate-950/60 p-5 text-center">
                   <p className="text-sm text-slate-400">Mixed source output</p>
-                  <p className="mt-3 font-mono text-cyan-100">q = 6+ … 18+</p>
+                  <p className="mt-3 font-mono text-cyan-100">q = 6+ - 18+</p>
                 </div>
                 <div className="relative h-32 rounded-full border-4 border-cyan-400/20">
                   <p className="absolute inset-x-0 top-12 text-center text-sm text-slate-300">
