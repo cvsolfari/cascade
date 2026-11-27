@@ -168,7 +168,7 @@ export default function ProductionChallengesPage() {
                 emits a broad bell-curve spectrum known as a Charge State Distribution (CSD).
               </p>
               <p>
-                If an operator needs Au<sup>13+</sup> or Xe<sup>20+</sup>, the source may produce
+                If an operator needs Au<sup>13+</sup>, the source may produce
                 neighboring states from 8+ through 18+. Different charge-to-mass ratios accelerate
                 and bend differently, so mixed states cannot remain in the same tuned beamline.
               </p>

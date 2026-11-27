@@ -344,7 +344,7 @@ export default function ApplicationsPage() {
                 ],
                 [
                   "Why are heavy ions preferred over X-rays for some cancer therapy?",
-                  "Heavy ions such as C6+ exhibit a sharp Bragg Peak, releasing most energy at a precise depth rather than across the full entry and exit path. Their dense, clustered DNA damage is effective against radio-resistant tumors.",
+                  "Heavy ions such as C6+ exhibit a sharp Bragg Peak, releasing most energy at a precise depth rather than across the full entry and exit path. Their dense, clustered DNA damage is effective against radioresistant tumors.",
                 ],
               ].map(([question, answer]) => (
                 <details key={question} className="group rounded-2xl border border-white/10 bg-white/[0.035] open:bg-white/[0.055]">
