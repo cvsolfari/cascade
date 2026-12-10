@@ -1,5 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Script from "next/script";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: "Contact Cascade Dynamics",
+  },
+  description:
+    "Contact Cascade Dynamics to discuss ion source collaborations or subscribe to company newsletters for updates on space electronics radiation testing.",
+};
 
 export default function ContactPage() {
   return (

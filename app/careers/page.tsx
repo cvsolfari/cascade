@@ -1,3 +1,13 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: "Careers at Cascade Dynamics",
+  },
+  description:
+    "Explore careers at Cascade Dynamics and open roles in computational plasma physics and laser-matter interaction engineering for advanced ion source technology.",
+};
+
 export default function CareersPage() {
   return (
     <main className="relative min-h-screen overflow-hidden text-slate-100">

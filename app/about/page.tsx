@@ -1,4 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: "About Cascade Dynamics",
+  },
+  description:
+    "Learn how Cascade Dynamics is expanding US space electronics SEE testing with high-charge-state ion source technology and advanced heavy-ion beamline solutions.",
+};
 
 export default function AboutPage() {
   return (

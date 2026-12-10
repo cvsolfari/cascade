@@ -1,3 +1,13 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: "Cascade Dynamics News & Company Updates",
+  },
+  description:
+    "Read the latest Cascade Dynamics news, team updates, conference highlights, company milestones, and research developments in space electronics radiation testing.",
+};
+
 const newsItems = [
   {
     date: "2026-11",
