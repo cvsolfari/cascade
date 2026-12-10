@@ -68,7 +68,7 @@ const newsItems = [
     month: "Jun",
     title: "ICOPS 2026",
     location: "Lake Tahoe, Nevada",
-    href: "https://icops2026.org/",
+    href: "https://icops.ieee.org/icops2026/",
     description:
       "Craig and Erik attended the IEEE International Conference on Plasma Science (ICOPS) in Lake Tahoe to speak with plasma physics experts, network with researchers in dusty plasmas and talk about low pressure plasma dynamics.",
   },
