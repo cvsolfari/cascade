@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Where High-Charge-State Heavy Ions Are Used: 3D Chips, Cancer Therapy & Space",
+  title: "High-Charge-State Ion Applications: Chips, Cancer & Space",
   description:
     "Explore applications of high-charge-state heavy ions in 3D semiconductor radiation testing, cancer therapy, semiconductor implantation, and nuclear research.",
   keywords: [

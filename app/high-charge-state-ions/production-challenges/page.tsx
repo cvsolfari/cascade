@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Why High-Charge-State Ions Are So Hard to Make: Physics & Engineering Limits",
+  title: "High-Charge-State Ion Production: Key Challenges",
   description:
     "Learn about rising ionization energies, broad charge-state distributions, space-charge blow-up, and solid-metal feed challenges in high-charge-state ion production.",
   keywords: [

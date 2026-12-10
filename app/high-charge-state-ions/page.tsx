@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "What Are High-Charge-State Ions? Accelerator Physics & Scaling",
+  title: "High-Charge-State Ions: Physics & Accelerator Scaling",
   description:
     "Learn what high-charge-state ions are, how increasing ion charge from +1 or +6 to +10+ multiplies accelerator energy, and why high-charge-state beams shrink facility size and cost.",
   keywords: [

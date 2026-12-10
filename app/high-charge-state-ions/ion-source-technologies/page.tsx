@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Comparing High-Charge-State Ion Sources: ECR, EBIS, Foil Strippers & Vacuum Arcs",
+  title: "High-Charge-State Ion Sources: ECR, EBIS & Alternatives",
   description:
     "Compare ECRIS, EBIS/EBIT, tandem foil strippers, vacuum arcs, and laser ion sources by charge state, operating mode, purity, current, and infrastructure.",
   keywords: [
