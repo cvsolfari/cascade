@@ -1,0 +1,18 @@
+# Cascade Dynamics
+
+> Cascade Dynamics develops compact, high-charge-state heavy-ion source systems for accelerator upgrades, space electronics radiation testing, semiconductor qualification, and high-energy beamline applications.
+
+## Complete knowledge base
+
+- [Cascade Dynamics — Complete Technical Knowledge Base](https://www.cascadedynamics.com/llms-full.txt): Full technical reference covering high-charge-state ion scaling, applications, production challenges, ion-source technologies, and authoritative references.
+
+## Public pages
+
+- [High-Charge-State Ions](https://www.cascadedynamics.com/high-charge-state-ions): Overview of charge-to-mass scaling, accelerator performance, magnetic rigidity, and stripping losses.
+- [Applications](https://www.cascadedynamics.com/high-charge-state-ions/applications): Uses in SEE radiation testing, radiotherapy, semiconductor implantation, and fundamental physics.
+- [Production Challenges](https://www.cascadedynamics.com/high-charge-state-ions/production-challenges): Ionization, charge-state distributions, space charge, and solid-feed challenges.
+- [Ion-Source Technologies](https://www.cascadedynamics.com/high-charge-state-ions/ion-source-technologies): Comparison of ECRIS, EBIS/EBIT, strippers, vacuum arcs, and laser ion sources.
+- [About Cascade Dynamics](https://www.cascadedynamics.com/about): Company vision, mission, leadership, and current work.
+- [Careers](https://www.cascadedynamics.com/careers): Open positions and opportunities to join the founding team.
+- [News](https://www.cascadedynamics.com/news): Company milestones, conference participation, and team updates.
+- [Contact](https://www.cascadedynamics.com/contact): Collaboration inquiries and newsletter signup.
