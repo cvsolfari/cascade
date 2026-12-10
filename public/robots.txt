@@ -1,0 +1,31 @@
+# Cascade Dynamics - robots.txt
+
+User-agent: *
+# Block CMS & system paths
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /login/
+Disallow: /dashboard/
+Disallow: /api/
+
+# Block staging, drafts & internal search
+Disallow: /staging/
+Disallow: /dev/
+Disallow: /drafts/
+Disallow: /*?s=
+Disallow: /*?search=
+
+# Block sensitive business, grant & investor directories
+Disallow: /investors/
+Disallow: /dataroom/
+Disallow: /sbir/
+Disallow: /proposals/
+Disallow: /private-docs/
+
+# Explicitly allow public SEO/AEO content & assets
+Allow: /high-charge-state-ions/
+Allow: /assets/
+Allow: /images/
+
+# Sitemap location
+Sitemap: https://www.cascadedynamics.com/sitemap.xml
