@@ -6,7 +6,7 @@ const description =
   "Cascade Dynamics develops high-charge-state heavy-ion source technology for accelerator upgrades, 3D semiconductor SEE testing, and compact high-energy beamlines.";
 
 export const metadata: Metadata = {
-  title: "High-Charge-State Ion Source Engineering for SEE Testing",
+  title: "High-Charge-State Ion Sources for Space Electronics Testing",
   description,
   alternates: {
     canonical: "/",
@@ -14,13 +14,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "/",
-    title: "High-Charge-State Ion Source Engineering for SEE Testing",
+    title: "High-Charge-State Ion Sources for Space Electronics Testing",
     description,
     images: ["/img/IMG_2980.JPG"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "High-Charge-State Ion Source Engineering for SEE Testing",
+    title: "High-Charge-State Ion Sources for Space Electronics Testing",
     description,
     images: ["/img/IMG_2980.JPG"],
   },
