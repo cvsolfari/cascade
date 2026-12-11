@@ -37,9 +37,56 @@ export default function CareersPage() {
           </p>
           <p>
             Our work brings together light, matter, plasma, and charged-particle
-            beams. Explore our current openings below.
+            beams. Explore our current openings below, and get in touch if your
+            experience could help us bring this technology to market.
           </p>
         </div>
+
+        <section className="mt-10 max-w-3xl" aria-labelledby="career-interests">
+          <h2
+            id="career-interests"
+            className="text-xl font-semibold text-white"
+          >
+            We welcome your interest
+          </h2>
+          <p className="mt-4 text-lg leading-8 text-slate-300">
+            We are accepting resumes from Ph.D. holders and candidates with
+            expertise in areas including:
+          </p>
+          <ul className="mt-4 flex flex-wrap gap-2 text-sm text-cyan-100">
+            {[
+              "Lasers",
+              "Nanoparticles",
+              "Ion sources",
+              "Cyclotrons",
+              "Computational plasma physics",
+              "Mechanical engineering",
+              "Electrical engineering",
+            ].map((area) => (
+              <li
+                key={area}
+                className="rounded-full border border-cyan-300/25 bg-slate-950/40 px-3 py-1.5"
+              >
+                {area}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-5 text-lg leading-8 text-slate-300">
+            As a deep-tech startup bringing a high-performance ion source to
+            market, we value curious, collaborative people excited to turn
+            ambitious science and engineering into practical technology. If
+            you are interested, share your information through our{" "}
+            <a
+              href="https://www.linkedin.com/company/cascadedynamics"
+              target="_blank"
+              rel="noreferrer"
+              className="font-medium text-cyan-300 underline decoration-cyan-300/50 underline-offset-4 transition hover:text-white"
+            >
+              Cascade Dynamics LinkedIn company page
+            </a>
+            .
+          </p>
+        </section>
 
         <section className="mt-14 border-t border-white/15" aria-labelledby="open-positions">
           <h2 id="open-positions" className="py-5 text-sm font-semibold uppercase tracking-[0.16em] text-slate-400">
