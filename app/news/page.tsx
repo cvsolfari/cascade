@@ -10,6 +10,15 @@ export const metadata: Metadata = {
 
 const newsItems = [
   {
+    date: "2026-12",
+    month: "Dec",
+    title: "Craig Vodnik Joins Cascade Dynamics as CEO and Co-Founder",
+    location: "Champaign, Illinois",
+    href: "https://lnkd.in/p/gmcUbVi7",
+    description:
+      "Craig Vodnik joins Cascade Dynamics as CEO and Co-Founder. He previously served as an advisor and holds a bachelor's degree in Nuclear Engineering. Craig will lead corporate matters and commercialization.",
+  },
+  {
     date: "2026-11",
     month: "Nov",
     title: "Steve Lidia Joins Cascade Dynamics as Scientific Advisor",
